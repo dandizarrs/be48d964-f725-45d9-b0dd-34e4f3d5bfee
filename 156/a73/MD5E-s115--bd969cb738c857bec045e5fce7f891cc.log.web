@@ -1,0 +1,12 @@
+1775675267s 1 https://dandiarchive.s3.amazonaws.com/zarr/be48d964-f725-45d9-b0dd-34e4f3d5bfee/processing/VISp_5/dff_timeseries/dff_timeseries/rois/0?versionId=3G.AC_k4mhjHg2lPBXeReRnbFtUz4.xW
+1775675267s 1 https://api.dandiarchive.org/api/zarr/be48d964-f725-45d9-b0dd-34e4f3d5bfee/files?prefix=processing%2FVISp_5%2Fdff_timeseries%2Fdff_timeseries%2Frois%2F0&download=true
+1775675277s 1 https://dandiarchive.s3.amazonaws.com/zarr/be48d964-f725-45d9-b0dd-34e4f3d5bfee/processing/VISp_5/event_timeseries/rois/0?versionId=avzOD8OnVbMULkd5bCTOqqYGgeHgqTyG
+1775675277s 1 https://api.dandiarchive.org/api/zarr/be48d964-f725-45d9-b0dd-34e4f3d5bfee/files?prefix=processing%2FVISp_5%2Fevent_timeseries%2Frois%2F0&download=true
+1775675277s 1 https://dandiarchive.s3.amazonaws.com/zarr/be48d964-f725-45d9-b0dd-34e4f3d5bfee/processing/VISp_5/image_segmentation/roi_table/id/0?versionId=YyNHxV.xf3HtaY9rLDek1yiyjtoYuqRi
+1775675277s 1 https://api.dandiarchive.org/api/zarr/be48d964-f725-45d9-b0dd-34e4f3d5bfee/files?prefix=processing%2FVISp_5%2Fimage_segmentation%2Froi_table%2Fid%2F0&download=true
+1775675279s 1 https://dandiarchive.s3.amazonaws.com/zarr/be48d964-f725-45d9-b0dd-34e4f3d5bfee/processing/VISp_5/neuropil_corrected_timeseries/rois/0?versionId=olKgYy3.p3bBekLaBWBdpZ62B3qDWWzv
+1775675279s 1 https://api.dandiarchive.org/api/zarr/be48d964-f725-45d9-b0dd-34e4f3d5bfee/files?prefix=processing%2FVISp_5%2Fneuropil_corrected_timeseries%2Frois%2F0&download=true
+1775675280s 1 https://dandiarchive.s3.amazonaws.com/zarr/be48d964-f725-45d9-b0dd-34e4f3d5bfee/processing/VISp_5/neuropil_fluorescence_timeseries/rois/0?versionId=7MxR6.JwZpbbpmNTzLs1HS2.wSsA375b
+1775675280s 1 https://api.dandiarchive.org/api/zarr/be48d964-f725-45d9-b0dd-34e4f3d5bfee/files?prefix=processing%2FVISp_5%2Fneuropil_fluorescence_timeseries%2Frois%2F0&download=true
+1775675280s 1 https://dandiarchive.s3.amazonaws.com/zarr/be48d964-f725-45d9-b0dd-34e4f3d5bfee/processing/VISp_5/raw_timeseries/ROI_fluorescence_timeseries/rois/0?versionId=xeipfN5OT81rdE47SsRRhi8HfcaJkklP
+1775675280s 1 https://api.dandiarchive.org/api/zarr/be48d964-f725-45d9-b0dd-34e4f3d5bfee/files?prefix=processing%2FVISp_5%2Fraw_timeseries%2FROI_fluorescence_timeseries%2Frois%2F0&download=true
